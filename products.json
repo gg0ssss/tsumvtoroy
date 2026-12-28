@@ -1,9 +1,4 @@
 {
-  "https://collect.tsum.ru/item/ITEM374847": {
-    "title": "Товар",
-    "price": "995 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM374227": {
     "title": "Товар",
     "price": "415 000 ₽",
@@ -64,6 +59,26 @@
     "price": "374 000 ₽\n263 500 ₽\n -30%",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM232218": {
+    "title": "Товар",
+    "price": "539 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM359851": {
+    "title": "Товар",
+    "price": "499 500 ₽\n323 500 ₽\n -35%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM362237": {
+    "title": "Товар",
+    "price": "699 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM403867": {
+    "title": "Товар",
+    "price": "359 500 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM379619": {
     "title": "Товар",
     "price": "2 510 000 ₽",
@@ -102,11 +117,6 @@
   "https://collect.tsum.ru/item/ITEM379552": {
     "title": "Товар",
     "price": "359 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM379557": {
-    "title": "Товар",
-    "price": "287 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM392677": {
@@ -164,6 +174,11 @@
     "price": "218 000 ₽\n193 000 ₽\n -11%",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM374847": {
+    "title": "Товар",
+    "price": "995 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM379274": {
     "title": "Товар",
     "price": "253 000 ₽\n209 000 ₽\n -17%",
@@ -207,11 +222,6 @@
   "https://collect.tsum.ru/item/ITEM241003": {
     "title": "Товар",
     "price": "299 500 ₽\n234 300 ₽\n -22%",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM245498": {
-    "title": "Товар",
-    "price": "226 700 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM252590": {
@@ -429,14 +439,14 @@
     "price": "328 000 ₽\n225 600 ₽\n -31%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM372309": {
-    "title": "Товар",
-    "price": "264 050 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM372987": {
     "title": "Товар",
     "price": "286 000 ₽\n249 600 ₽\n -13%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM372309": {
+    "title": "Товар",
+    "price": "264 050 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM406098": {
@@ -449,6 +459,11 @@
     "price": "399 500 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM406071": {
+    "title": "Товар",
+    "price": "375 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM406072": {
     "title": "Товар",
     "price": "615 500 ₽",
@@ -457,11 +472,6 @@
   "https://collect.tsum.ru/item/ITEM406073": {
     "title": "Товар",
     "price": "570 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM406071": {
-    "title": "Товар",
-    "price": "375 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM379078": {
@@ -594,11 +604,6 @@
     "price": "3 430 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM405914": {
-    "title": "Товар",
-    "price": "692 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM405916": {
     "title": "Товар",
     "price": "297 000 ₽",
@@ -607,6 +612,11 @@
   "https://collect.tsum.ru/item/ITEM405926": {
     "title": "Товар",
     "price": "158 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM405914": {
+    "title": "Товар",
+    "price": "692 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM68642": {
@@ -674,11 +684,6 @@
     "price": "970 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM405755": {
-    "title": "Товар",
-    "price": "615 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM405756": {
     "title": "Товар",
     "price": "1 400 000 ₽",
@@ -702,6 +707,11 @@
   "https://collect.tsum.ru/item/ITEM405745": {
     "title": "Товар",
     "price": "372 000 ₽\n199 500 ₽\n -46%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM405755": {
+    "title": "Товар",
+    "price": "615 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM405731": {
@@ -819,11 +829,6 @@
     "price": "2 850 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM405642": {
-    "title": "Товар",
-    "price": "1 070 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM405644": {
     "title": "Товар",
     "price": "995 000 ₽",
@@ -852,6 +857,11 @@
   "https://collect.tsum.ru/item/ITEM405628": {
     "title": "Товар",
     "price": "198 000 ₽\n178 000 ₽\n -10%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM405642": {
+    "title": "Товар",
+    "price": "1 070 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM405614": {
@@ -939,6 +949,11 @@
     "price": "2 500 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM397079": {
+    "title": "Товар",
+    "price": "269 500 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM397765": {
     "title": "Товар",
     "price": "99 900 ₽",
@@ -957,16 +972,6 @@
   "https://collect.tsum.ru/item/ITEM402934": {
     "title": "Товар",
     "price": "638 000 ₽\n486 000 ₽\n -24%",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM397079": {
-    "title": "Товар",
-    "price": "269 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM405592": {
-    "title": "Товар",
-    "price": "1 105 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM405560": {
@@ -1039,14 +1044,14 @@
     "price": "670 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM405451": {
-    "title": "Товар",
-    "price": "595 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM405452": {
     "title": "Товар",
     "price": "995 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM405451": {
+    "title": "Товар",
+    "price": "595 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM378137": {
@@ -1089,11 +1094,6 @@
     "price": "438 500 ₽\n307 000 ₽\n -30%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM405436": {
-    "title": "Товар",
-    "price": "275 000 ₽\n256 000 ₽\n -7%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM405437": {
     "title": "Товар",
     "price": "354 000 ₽",
@@ -1112,11 +1112,6 @@
   "https://collect.tsum.ru/item/ITEM365752": {
     "title": "Товар",
     "price": "594 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM377919": {
-    "title": "Товар",
-    "price": "225 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM377950": {
@@ -1174,14 +1169,19 @@
     "price": "3 215 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM405326": {
+    "title": "Товар",
+    "price": "769 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM405325": {
     "title": "Товар",
     "price": "265 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM405326": {
+  "https://collect.tsum.ru/item/ITEM377833": {
     "title": "Товар",
-    "price": "769 000 ₽",
+    "price": "832 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM387109": {
@@ -1267,6 +1267,11 @@
   "https://collect.tsum.ru/item/ITEM405132": {
     "title": "Товар",
     "price": "418 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM405129": {
+    "title": "Товар",
+    "price": "1 655 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM405120": {
@@ -1369,11 +1374,6 @@
     "price": "396 000 ₽\n319 500 ₽\n -19%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM404929": {
-    "title": "Товар",
-    "price": "148 500 ₽\n95 000 ₽\n -36%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM404930": {
     "title": "Товар",
     "price": "176 000 ₽\n99 500 ₽\n -43%",
@@ -1387,6 +1387,11 @@
   "https://collect.tsum.ru/item/ITEM404939": {
     "title": "Товар",
     "price": "186 500 ₽\n170 000 ₽\n -9%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM404929": {
+    "title": "Товар",
+    "price": "148 500 ₽\n95 000 ₽\n -36%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM364354": {
@@ -1439,11 +1444,6 @@
     "price": "388 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM404835": {
-    "title": "Товар",
-    "price": "799 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM404846": {
     "title": "Товар",
     "price": "1 225 000 ₽",
@@ -1487,6 +1487,11 @@
   "https://collect.tsum.ru/item/ITEM404827": {
     "title": "Товар",
     "price": "499 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM404835": {
+    "title": "Товар",
+    "price": "799 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM337550": {
@@ -1569,6 +1574,11 @@
     "price": "383 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM404684": {
+    "title": "Товар",
+    "price": "324 500 ₽\n299 500 ₽\n -8%",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM404680": {
     "title": "Товар",
     "price": "196 000 ₽",
@@ -1577,11 +1587,6 @@
   "https://collect.tsum.ru/item/ITEM404683": {
     "title": "Товар",
     "price": "352 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM404684": {
-    "title": "Товар",
-    "price": "324 500 ₽\n299 500 ₽\n -8%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM377138": {
@@ -1664,16 +1669,6 @@
     "price": "220 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM404578": {
-    "title": "Товар",
-    "price": "995 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM404579": {
-    "title": "Товар",
-    "price": "956 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM404587": {
     "title": "Товар",
     "price": "950 000 ₽",
@@ -1704,9 +1699,19 @@
     "price": "599 500 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM404559": {
+    "title": "Товар",
+    "price": "2 995 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM404561": {
     "title": "Товар",
     "price": "622 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM404563": {
+    "title": "Товар",
+    "price": "995 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM404567": {
@@ -1719,9 +1724,14 @@
     "price": "995 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM404524": {
+  "https://collect.tsum.ru/item/ITEM404578": {
     "title": "Товар",
-    "price": "380 000 ₽",
+    "price": "995 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM404579": {
+    "title": "Товар",
+    "price": "956 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM404531": {
@@ -1747,6 +1757,11 @@
   "https://collect.tsum.ru/item/ITEM404510": {
     "title": "Товар",
     "price": "198 000 ₽\n118 000 ₽\n -40%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM404524": {
+    "title": "Товар",
+    "price": "380 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM404485": {
@@ -1804,11 +1819,6 @@
     "price": "1 970 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM404444": {
-    "title": "Товар",
-    "price": "1 390 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM404453": {
     "title": "Товар",
     "price": "1 790 000 ₽",
@@ -1834,6 +1844,16 @@
     "price": "599 500 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM404442": {
+    "title": "Товар",
+    "price": "995 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM404444": {
+    "title": "Товар",
+    "price": "1 390 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM404403": {
     "title": "Товар",
     "price": "620 000 ₽",
@@ -1854,16 +1874,6 @@
     "price": "439 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM404294": {
-    "title": "Товар",
-    "price": "108 000 ₽\n99 500 ₽\n -8%",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM404295": {
-    "title": "Товар",
-    "price": "125 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM404298": {
     "title": "Товар",
     "price": "170 500 ₽",
@@ -1872,6 +1882,16 @@
   "https://collect.tsum.ru/item/ITEM404300": {
     "title": "Товар",
     "price": "187 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM404294": {
+    "title": "Товар",
+    "price": "108 000 ₽\n99 500 ₽\n -8%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM404295": {
+    "title": "Товар",
+    "price": "125 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM404264": {
@@ -2004,16 +2024,6 @@
     "price": "1 760 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM404128": {
-    "title": "Товар",
-    "price": "340 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM404129": {
-    "title": "Товар",
-    "price": "340 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM404130": {
     "title": "Товар",
     "price": "199 500 ₽\n180 000 ₽\n -10%",
@@ -2039,14 +2049,24 @@
     "price": "415 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM404107": {
+  "https://collect.tsum.ru/item/ITEM404128": {
     "title": "Товар",
-    "price": "110 000 ₽",
+    "price": "340 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM404129": {
+    "title": "Товар",
+    "price": "340 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM404108": {
     "title": "Товар",
     "price": "538 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM404107": {
+    "title": "Товар",
+    "price": "110 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM360500": {
@@ -2294,11 +2314,6 @@
     "price": "380 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM403867": {
-    "title": "Товар",
-    "price": "399 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM403871": {
     "title": "Товар",
     "price": "499 500 ₽",
@@ -2339,11 +2354,6 @@
     "price": "235 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM403769": {
-    "title": "Товар",
-    "price": "328 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM403772": {
     "title": "Товар",
     "price": "523 000 ₽",
@@ -2369,14 +2379,19 @@
     "price": "3 430 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM403722": {
+  "https://collect.tsum.ru/item/ITEM403769": {
     "title": "Товар",
-    "price": "1 890 000 ₽",
+    "price": "328 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM403715": {
     "title": "Товар",
     "price": "599 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM403722": {
+    "title": "Товар",
+    "price": "1 890 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM403710": {
@@ -2559,11 +2574,6 @@
     "price": "420 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM403432": {
-    "title": "Товар",
-    "price": "459 500 ₽\n410 000 ₽\n -11%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM403435": {
     "title": "Товар",
     "price": "3 500 000 ₽",
@@ -2577,6 +2587,11 @@
   "https://collect.tsum.ru/item/ITEM403431": {
     "title": "Товар",
     "price": "2 990 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM403432": {
+    "title": "Товар",
+    "price": "459 500 ₽\n410 000 ₽\n -11%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM375763": {
@@ -2619,11 +2634,6 @@
     "price": "945 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM403359": {
-    "title": "Товар",
-    "price": "650 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM403350": {
     "title": "Товар",
     "price": "325 000 ₽",
@@ -2632,6 +2642,11 @@
   "https://collect.tsum.ru/item/ITEM403358": {
     "title": "Товар",
     "price": "123 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM403359": {
+    "title": "Товар",
+    "price": "650 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM403330": {
@@ -2644,6 +2659,11 @@
     "price": "620 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM403310": {
+    "title": "Товар",
+    "price": "159 950 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM403318": {
     "title": "Товар",
     "price": "399 450 ₽",
@@ -2652,11 +2672,6 @@
   "https://collect.tsum.ru/item/ITEM403306": {
     "title": "Товар",
     "price": "1 160 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM403310": {
-    "title": "Товар",
-    "price": "159 950 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM375599": {
@@ -2684,11 +2699,6 @@
     "price": "154 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM403298": {
-    "title": "Товар",
-    "price": "317 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM403299": {
     "title": "Товар",
     "price": "350 000 ₽",
@@ -2697,6 +2707,11 @@
   "https://collect.tsum.ru/item/ITEM403303": {
     "title": "Товар",
     "price": "199 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM403298": {
+    "title": "Товар",
+    "price": "317 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM403198": {
@@ -2719,11 +2734,6 @@
     "price": "399 500 ₽\n218 750 ₽\n -45%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM403138": {
-    "title": "Товар",
-    "price": "384 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM403132": {
     "title": "Товар",
     "price": "120 000 ₽",
@@ -2732,6 +2742,11 @@
   "https://collect.tsum.ru/item/ITEM403133": {
     "title": "Товар",
     "price": "422 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM403138": {
+    "title": "Товар",
+    "price": "384 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM403093": {
@@ -2774,19 +2789,9 @@
     "price": "1 700 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM402997": {
-    "title": "Товар",
-    "price": "3 310 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM402990": {
     "title": "Товар",
     "price": "3 430 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM402991": {
-    "title": "Товар",
-    "price": "740 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM383044": {
@@ -2797,11 +2802,6 @@
   "https://collect.tsum.ru/item/ITEM389575": {
     "title": "Товар",
     "price": "299 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM402963": {
-    "title": "Товар",
-    "price": "243 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM402968": {
@@ -2819,6 +2819,11 @@
     "price": "375 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM402963": {
+    "title": "Товар",
+    "price": "243 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM402928": {
     "title": "Товар",
     "price": "175 500 ₽",
@@ -2829,14 +2834,14 @@
     "price": "995 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM402887": {
-    "title": "Товар",
-    "price": "2 995 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM402881": {
     "title": "Товар",
     "price": "3 150 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM402887": {
+    "title": "Товар",
+    "price": "2 995 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM402879": {
@@ -2867,6 +2872,11 @@
   "https://collect.tsum.ru/item/ITEM402853": {
     "title": "Товар",
     "price": "431 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM402854": {
+    "title": "Товар",
+    "price": "650 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM402825": {
@@ -2930,6 +2940,11 @@
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM402627": {
+    "title": "Товар",
+    "price": "150 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM402628": {
     "title": "Товар",
     "price": "150 000 ₽",
     "in_stock": true
@@ -3244,14 +3259,19 @@
     "price": "253 000 ₽\n146 000 ₽\n -42%",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM401979": {
+    "title": "Товар",
+    "price": "650 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM401985": {
     "title": "Товар",
     "price": "580 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM401979": {
+  "https://collect.tsum.ru/item/ITEM401913": {
     "title": "Товар",
-    "price": "650 000 ₽",
+    "price": "899 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM381819": {
@@ -3272,11 +3292,6 @@
   "https://collect.tsum.ru/item/ITEM401815": {
     "title": "Товар",
     "price": "149 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM401813": {
-    "title": "Товар",
-    "price": "138 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM401804": {
@@ -3414,24 +3429,19 @@
     "price": "1 425 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM401544": {
-    "title": "Товар",
-    "price": "290 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM401553": {
     "title": "Товар",
     "price": "995 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM401557": {
-    "title": "Товар",
-    "price": "317 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM401543": {
     "title": "Товар",
     "price": "1 650 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM401544": {
+    "title": "Товар",
+    "price": "290 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM401539": {
@@ -3514,11 +3524,6 @@
     "price": "277 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM401356": {
-    "title": "Товар",
-    "price": "995 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM401358": {
     "title": "Товар",
     "price": "699 500 ₽",
@@ -3527,6 +3532,11 @@
   "https://collect.tsum.ru/item/ITEM401352": {
     "title": "Товар",
     "price": "1 650 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM401356": {
+    "title": "Товар",
+    "price": "995 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM401340": {
@@ -3554,11 +3564,6 @@
     "price": "251 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM401334": {
-    "title": "Товар",
-    "price": "159 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM401320": {
     "title": "Товар",
     "price": "538 500 ₽",
@@ -3567,6 +3572,11 @@
   "https://collect.tsum.ru/item/ITEM401333": {
     "title": "Товар",
     "price": "121 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM401334": {
+    "title": "Товар",
+    "price": "159 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM401312": {
@@ -3589,11 +3599,6 @@
     "price": "1 150 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM401269": {
-    "title": "Товар",
-    "price": "620 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM401259": {
     "title": "Товар",
     "price": "160 000 ₽",
@@ -3602,6 +3607,11 @@
   "https://collect.tsum.ru/item/ITEM401265": {
     "title": "Товар",
     "price": "1 175 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM401269": {
+    "title": "Товар",
+    "price": "620 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM401243": {
@@ -3859,14 +3869,14 @@
     "price": "499 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM401047": {
-    "title": "Товар",
-    "price": "340 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM401053": {
     "title": "Товар",
     "price": "350 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM401047": {
+    "title": "Товар",
+    "price": "340 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM401028": {
@@ -3919,16 +3929,6 @@
     "price": "1 735 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM400817": {
-    "title": "Товар",
-    "price": "210 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM400818": {
-    "title": "Товар",
-    "price": "110 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM400806": {
     "title": "Товар",
     "price": "299 000 ₽\n199 500 ₽\n -33%",
@@ -3937,6 +3937,16 @@
   "https://collect.tsum.ru/item/ITEM400815": {
     "title": "Товар",
     "price": "299 000 ₽\n225 000 ₽\n -25%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM400817": {
+    "title": "Товар",
+    "price": "210 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM400818": {
+    "title": "Товар",
+    "price": "110 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM400782": {
@@ -4014,11 +4024,6 @@
     "price": "75 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM400478": {
-    "title": "Товар",
-    "price": "692 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM400487": {
     "title": "Товар",
     "price": "664 000 ₽",
@@ -4027,6 +4032,11 @@
   "https://collect.tsum.ru/item/ITEM400458": {
     "title": "Товар",
     "price": "149 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM400478": {
+    "title": "Товар",
+    "price": "692 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM391958": {
@@ -4057,11 +4067,6 @@
   "https://collect.tsum.ru/item/ITEM361568": {
     "title": "Товар",
     "price": "530 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM400277": {
-    "title": "Товар",
-    "price": "324 500 ₽\n299 500 ₽\n -8%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM400278": {
@@ -4122,6 +4127,11 @@
   "https://collect.tsum.ru/item/ITEM400274": {
     "title": "Товар",
     "price": "275 000 ₽\n250 000 ₽\n -9%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM400277": {
+    "title": "Товар",
+    "price": "324 500 ₽\n299 500 ₽\n -8%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM400254": {
@@ -4264,14 +4274,14 @@
     "price": "895 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM399691": {
-    "title": "Товар",
-    "price": "9 950 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM399697": {
     "title": "Товар",
     "price": "12 000 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM399691": {
+    "title": "Товар",
+    "price": "9 950 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM399607": {
@@ -4354,11 +4364,6 @@
     "price": "337 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM399239": {
-    "title": "Товар",
-    "price": "324 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM399207": {
     "title": "Товар",
     "price": "350 000 ₽",
@@ -4397,11 +4402,6 @@
   "https://collect.tsum.ru/item/ITEM399109": {
     "title": "Товар",
     "price": "323 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM359851": {
-    "title": "Товар",
-    "price": "499 500 ₽\n359 550 ₽\n -28%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM365395": {
@@ -4604,11 +4604,6 @@
     "price": "650 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM398485": {
-    "title": "Товар",
-    "price": "231 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM398489": {
     "title": "Товар",
     "price": "1 505 000 ₽",
@@ -4617,6 +4612,11 @@
   "https://collect.tsum.ru/item/ITEM398471": {
     "title": "Товар",
     "price": "467 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM398485": {
+    "title": "Товар",
+    "price": "231 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM398458": {
@@ -4657,16 +4657,6 @@
   "https://collect.tsum.ru/item/ITEM398338": {
     "title": "Товар",
     "price": "550 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM398304": {
-    "title": "Товар",
-    "price": "140 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM398299": {
-    "title": "Товар",
-    "price": "599 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM398280": {
@@ -4809,11 +4799,6 @@
     "price": "383 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM397636": {
-    "title": "Товар",
-    "price": "1 050 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM397638": {
     "title": "Товар",
     "price": "645 000 ₽",
@@ -4822,6 +4807,11 @@
   "https://collect.tsum.ru/item/ITEM397634": {
     "title": "Товар",
     "price": "368 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM397636": {
+    "title": "Товар",
+    "price": "1 050 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM397583": {
@@ -4899,11 +4889,6 @@
     "price": "369 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM397187": {
-    "title": "Товар",
-    "price": "1 050 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM397188": {
     "title": "Товар",
     "price": "525 000 ₽",
@@ -4919,6 +4904,11 @@
     "price": "399 500 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM397187": {
+    "title": "Товар",
+    "price": "1 050 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM397156": {
     "title": "Товар",
     "price": "395 000 ₽",
@@ -4927,11 +4917,6 @@
   "https://collect.tsum.ru/item/ITEM397131": {
     "title": "Товар",
     "price": "1 125 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM397093": {
-    "title": "Товар",
-    "price": "336 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM397094": {
@@ -4962,6 +4947,11 @@
   "https://collect.tsum.ru/item/ITEM397092": {
     "title": "Товар",
     "price": "443 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM397093": {
+    "title": "Товар",
+    "price": "336 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM397022": {
@@ -5071,7 +5061,7 @@
   },
   "https://collect.tsum.ru/item/ITEM396723": {
     "title": "Товар",
-    "price": "995 000 ₽",
+    "price": "980 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM396690": {
@@ -5134,16 +5124,6 @@
     "price": "450 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM396446": {
-    "title": "Товар",
-    "price": "481 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM396448": {
-    "title": "Товар",
-    "price": "385 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM396461": {
     "title": "Товар",
     "price": "240 000 ₽",
@@ -5157,6 +5137,16 @@
   "https://collect.tsum.ru/item/ITEM396441": {
     "title": "Товар",
     "price": "461 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM396446": {
+    "title": "Товар",
+    "price": "481 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM396448": {
+    "title": "Товар",
+    "price": "385 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM396421": {
@@ -5202,11 +5192,6 @@
   "https://collect.tsum.ru/item/ITEM394138": {
     "title": "Товар",
     "price": "1 100 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM396210": {
-    "title": "Товар",
-    "price": "189 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM396211": {
@@ -5264,14 +5249,9 @@
     "price": "328 000 ₽\n275 000 ₽\n -16%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM396162": {
+  "https://collect.tsum.ru/item/ITEM396210": {
     "title": "Товар",
-    "price": "89 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM396163": {
-    "title": "Товар",
-    "price": "179 000 ₽",
+    "price": "189 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM396166": {
@@ -5297,6 +5277,16 @@
   "https://collect.tsum.ru/item/ITEM396152": {
     "title": "Товар",
     "price": "729 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM396162": {
+    "title": "Товар",
+    "price": "89 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM396163": {
+    "title": "Товар",
+    "price": "179 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM396139": {
@@ -5414,6 +5404,11 @@
     "price": "259 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM372605": {
+    "title": "Товар",
+    "price": "499 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM395706": {
     "title": "Товар",
     "price": "520 000 ₽",
@@ -5449,11 +5444,6 @@
     "price": "1 125 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM395576": {
-    "title": "Товар",
-    "price": "1 450 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM395578": {
     "title": "Товар",
     "price": "1 850 000 ₽",
@@ -5462,6 +5452,11 @@
   "https://collect.tsum.ru/item/ITEM395592": {
     "title": "Товар",
     "price": "835 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM395576": {
+    "title": "Товар",
+    "price": "1 450 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM395561": {
@@ -5514,11 +5509,6 @@
     "price": "237 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM395453": {
-    "title": "Товар",
-    "price": "1 100 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM395460": {
     "title": "Товар",
     "price": "860 000 ₽",
@@ -5527,6 +5517,11 @@
   "https://collect.tsum.ru/item/ITEM395462": {
     "title": "Товар",
     "price": "560 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM395453": {
+    "title": "Товар",
+    "price": "1 100 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM395443": {
@@ -5644,16 +5639,6 @@
     "price": "595 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM395198": {
-    "title": "Товар",
-    "price": "440 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM395199": {
-    "title": "Товар",
-    "price": "699 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM395203": {
     "title": "Товар",
     "price": "699 500 ₽",
@@ -5662,6 +5647,16 @@
   "https://collect.tsum.ru/item/ITEM395189": {
     "title": "Товар",
     "price": "435 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM395198": {
+    "title": "Товар",
+    "price": "440 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM395199": {
+    "title": "Товар",
+    "price": "699 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM395178": {
@@ -5784,11 +5779,6 @@
     "price": "120 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM394413": {
-    "title": "Товар",
-    "price": "352 000 ₽\n148 000 ₽\n -58%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM394415": {
     "title": "Товар",
     "price": "352 000 ₽\n148 000 ₽\n -58%",
@@ -5807,6 +5797,11 @@
   "https://collect.tsum.ru/item/ITEM394408": {
     "title": "Товар",
     "price": "161 500 ₽\n78 000 ₽\n -52%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM394413": {
+    "title": "Товар",
+    "price": "352 000 ₽\n148 000 ₽\n -58%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM394367": {
@@ -5884,11 +5879,6 @@
     "price": "1 275 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM394135": {
-    "title": "Товар",
-    "price": "524 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM394139": {
     "title": "Товар",
     "price": "1 100 000 ₽",
@@ -5912,6 +5902,11 @@
   "https://collect.tsum.ru/item/ITEM394119": {
     "title": "Товар",
     "price": "179 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM394135": {
+    "title": "Товар",
+    "price": "524 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM365396": {
@@ -6004,16 +5999,6 @@
     "price": "2 145 000 ₽\n950 000 ₽\n -56%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM393794": {
-    "title": "Товар",
-    "price": "1 050 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM393796": {
-    "title": "Товар",
-    "price": "1 390 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM393806": {
     "title": "Товар",
     "price": "181 500 ₽\n165 000 ₽\n -9%",
@@ -6022,6 +6007,16 @@
   "https://collect.tsum.ru/item/ITEM393807": {
     "title": "Товар",
     "price": "1 150 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM393794": {
+    "title": "Товар",
+    "price": "1 050 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM393796": {
+    "title": "Товар",
+    "price": "1 390 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM393775": {
@@ -6034,11 +6029,6 @@
     "price": "3 500 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM393739": {
-    "title": "Товар",
-    "price": "399 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM393750": {
     "title": "Товар",
     "price": "440 000 ₽",
@@ -6047,6 +6037,11 @@
   "https://collect.tsum.ru/item/ITEM393735": {
     "title": "Товар",
     "price": "475 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM393739": {
+    "title": "Товар",
+    "price": "399 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM393707": {
@@ -6084,14 +6079,14 @@
     "price": "226 500 ₽\n29 950 ₽\n -87%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM393334": {
-    "title": "Товар",
-    "price": "129 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM393328": {
     "title": "Товар",
     "price": "630 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM393334": {
+    "title": "Товар",
+    "price": "129 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM393291": {
@@ -6149,6 +6144,11 @@
     "price": "3 100 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM393010": {
+    "title": "Товар",
+    "price": "554 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM392979": {
     "title": "Товар",
     "price": "9 500 000 ₽",
@@ -6157,21 +6157,6 @@
   "https://collect.tsum.ru/item/ITEM392986": {
     "title": "Товар",
     "price": "3 430 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM392897": {
-    "title": "Товар",
-    "price": "313 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM392898": {
-    "title": "Товар",
-    "price": "310 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM392899": {
-    "title": "Товар",
-    "price": "436 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM392904": {
@@ -6195,6 +6180,21 @@
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM392914": {
+    "title": "Товар",
+    "price": "436 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM392897": {
+    "title": "Товар",
+    "price": "313 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM392898": {
+    "title": "Товар",
+    "price": "310 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM392899": {
     "title": "Товар",
     "price": "436 000 ₽",
     "in_stock": true
@@ -6249,11 +6249,6 @@
     "price": "420 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM392489": {
-    "title": "Товар",
-    "price": "110 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM392394": {
     "title": "Товар",
     "price": "144 000 ₽",
@@ -6284,6 +6279,11 @@
     "price": "8 910 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM392037": {
+    "title": "Товар",
+    "price": "181 500 ₽\n97 950 ₽\n -46%",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM392039": {
     "title": "Товар",
     "price": "995 000 ₽",
@@ -6301,7 +6301,7 @@
   },
   "https://collect.tsum.ru/item/ITEM392013": {
     "title": "Товар",
-    "price": "150 000 ₽",
+    "price": "145 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM392006": {
@@ -6317,11 +6317,6 @@
   "https://collect.tsum.ru/item/ITEM348539": {
     "title": "Товар",
     "price": "139 000 ₽\n88 000 ₽\n -37%",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM391972": {
-    "title": "Товар",
-    "price": "1 245 000 ₽\n1 070 000 ₽\n -14%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM391965": {
@@ -6354,19 +6349,14 @@
     "price": "950 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM391840": {
+  "https://collect.tsum.ru/item/ITEM391839": {
     "title": "Товар",
-    "price": "199 500 ₽",
+    "price": "413 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM391844": {
     "title": "Товар",
     "price": "3 150 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM391839": {
-    "title": "Товар",
-    "price": "413 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM363505": {
@@ -6464,11 +6454,6 @@
     "price": "1 195 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM391422": {
-    "title": "Товар",
-    "price": "725 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM391409": {
     "title": "Товар",
     "price": "120 000 ₽",
@@ -6479,19 +6464,24 @@
     "price": "784 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM391422": {
+    "title": "Товар",
+    "price": "725 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM391367": {
     "title": "Товар",
     "price": "2 995 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM391296": {
-    "title": "Товар",
-    "price": "542 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM391307": {
     "title": "Товар",
     "price": "599 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM391296": {
+    "title": "Товар",
+    "price": "542 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM370272": {
@@ -6522,6 +6512,11 @@
   "https://collect.tsum.ru/item/ITEM390961": {
     "title": "Товар",
     "price": "1 195 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM390963": {
+    "title": "Товар",
+    "price": "1 550 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM390943": {
@@ -6809,11 +6804,6 @@
     "price": "107 500 ₽\n78 500 ₽\n -27%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM388918": {
-    "title": "Товар",
-    "price": "438 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM383727": {
     "title": "Товар",
     "price": "950 000 ₽",
@@ -6929,11 +6919,6 @@
     "price": "399 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM387988": {
-    "title": "Товар",
-    "price": "121 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM387996": {
     "title": "Товар",
     "price": "899 500 ₽",
@@ -6954,6 +6939,11 @@
     "price": "352 000 ₽\n299 500 ₽\n -15%",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM387988": {
+    "title": "Товар",
+    "price": "121 500 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM387951": {
     "title": "Товар",
     "price": "3 190 000 ₽",
@@ -6964,24 +6954,24 @@
     "price": "3 290 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM387958": {
-    "title": "Товар",
-    "price": "352 000 ₽\n288 000 ₽\n -18%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM387953": {
     "title": "Товар",
     "price": "425 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM387917": {
+  "https://collect.tsum.ru/item/ITEM387958": {
     "title": "Товар",
-    "price": "121 000 ₽\n64 900 ₽\n -46%",
+    "price": "352 000 ₽\n288 000 ₽\n -18%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM387926": {
     "title": "Товар",
     "price": "440 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM387917": {
+    "title": "Товар",
+    "price": "121 000 ₽\n64 900 ₽\n -46%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM349186": {
@@ -6992,11 +6982,6 @@
   "https://collect.tsum.ru/item/ITEM387906": {
     "title": "Товар",
     "price": "308 000 ₽\n292 500 ₽\n -5%",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM387882": {
-    "title": "Товар",
-    "price": "550 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM387888": {
@@ -7017,6 +7002,11 @@
   "https://collect.tsum.ru/item/ITEM387879": {
     "title": "Товар",
     "price": "1 160 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM387882": {
+    "title": "Товар",
+    "price": "550 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM387813": {
@@ -7084,21 +7074,6 @@
     "price": "445 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM387373": {
-    "title": "Товар",
-    "price": "186 000 ₽\n164 000 ₽\n -12%",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM387376": {
-    "title": "Товар",
-    "price": "388 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM387377": {
-    "title": "Товар",
-    "price": "431 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM387378": {
     "title": "Товар",
     "price": "341 000 ₽\n269 000 ₽\n -21%",
@@ -7122,6 +7097,21 @@
   "https://collect.tsum.ru/item/ITEM387372": {
     "title": "Товар",
     "price": "143 000 ₽\n125 500 ₽\n -12%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM387373": {
+    "title": "Товар",
+    "price": "186 000 ₽\n164 000 ₽\n -12%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM387376": {
+    "title": "Товар",
+    "price": "388 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM387377": {
+    "title": "Товар",
+    "price": "431 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM387331": {
@@ -7149,14 +7139,14 @@
     "price": "299 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM387296": {
-    "title": "Товар",
-    "price": "680 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM387305": {
     "title": "Товар",
     "price": "219 500 ₽\n179 500 ₽\n -18%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM387296": {
+    "title": "Товар",
+    "price": "680 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM387276": {
@@ -7504,11 +7494,6 @@
     "price": "550 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM385012": {
-    "title": "Товар",
-    "price": "954 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM385025": {
     "title": "Товар",
     "price": "396 000 ₽\n199 500 ₽\n -50%",
@@ -7517,6 +7502,11 @@
   "https://collect.tsum.ru/item/ITEM384999": {
     "title": "Товар",
     "price": "590 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM385012": {
+    "title": "Товар",
+    "price": "954 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM382972": {
@@ -7534,14 +7524,14 @@
     "price": "550 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM384752": {
-    "title": "Товар",
-    "price": "995 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM384762": {
     "title": "Товар",
     "price": "420 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM384752": {
+    "title": "Товар",
+    "price": "995 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM384228": {
@@ -7576,7 +7566,7 @@
   },
   "https://collect.tsum.ru/item/ITEM384244": {
     "title": "Товар",
-    "price": "285 000 ₽",
+    "price": "280 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM384073": {
@@ -7639,14 +7629,14 @@
     "price": "670 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM383620": {
-    "title": "Товар",
-    "price": "476 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM383623": {
     "title": "Товар",
     "price": "699 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM383620": {
+    "title": "Товар",
+    "price": "476 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM178469": {
@@ -7657,11 +7647,6 @@
   "https://collect.tsum.ru/item/ITEM383595": {
     "title": "Товар",
     "price": "650 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM232218": {
-    "title": "Товар",
-    "price": "599 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM368259": {
@@ -7827,11 +7812,6 @@
   "https://collect.tsum.ru/item/ITEM382842": {
     "title": "Товар",
     "price": "253 000 ₽\n127 000 ₽\n -50%",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM367040": {
-    "title": "Товар",
-    "price": "470 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM382652": {
@@ -8049,19 +8029,9 @@
     "price": "2 250 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM380449": {
-    "title": "Товар",
-    "price": "119 990 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM380393": {
     "title": "Товар",
     "price": "328 000 ₽\n251 000 ₽\n -23%",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM380395": {
-    "title": "Товар",
-    "price": "253 000 ₽\n189 500 ₽\n -25%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM380267": {
@@ -8097,6 +8067,11 @@
   "https://collect.tsum.ru/item/ITEM379968": {
     "title": "Товар",
     "price": "120 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM379557": {
+    "title": "Товар",
+    "price": "287 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM307861": {
@@ -8204,11 +8179,6 @@
     "price": "450 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM375376": {
-    "title": "Товар",
-    "price": "1 215 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM375374": {
     "title": "Товар",
     "price": "599 500 ₽",
@@ -8264,21 +8234,6 @@
     "price": "250 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM374421": {
-    "title": "Товар",
-    "price": "248 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM374422": {
-    "title": "Товар",
-    "price": "175 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM374424": {
-    "title": "Товар",
-    "price": "337 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM374425": {
     "title": "Товар",
     "price": "348 000 ₽",
@@ -8297,6 +8252,21 @@
   "https://collect.tsum.ru/item/ITEM374416": {
     "title": "Товар",
     "price": "220 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM374421": {
+    "title": "Товар",
+    "price": "248 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM374422": {
+    "title": "Товар",
+    "price": "175 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM374424": {
+    "title": "Товар",
+    "price": "337 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM374388": {
@@ -8364,11 +8334,6 @@
     "price": "192 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM372649": {
-    "title": "Товар",
-    "price": "197 000 ₽\n185 000 ₽\n -6%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM372639": {
     "title": "Товар",
     "price": "352 000 ₽",
@@ -8377,6 +8342,11 @@
   "https://collect.tsum.ru/item/ITEM372647": {
     "title": "Товар",
     "price": "459 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM372649": {
+    "title": "Товар",
+    "price": "197 000 ₽\n185 000 ₽\n -6%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM364415": {
@@ -8534,14 +8504,14 @@
     "price": "430 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM370321": {
-    "title": "Товар",
-    "price": "4 100 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM370307": {
     "title": "Товар",
     "price": "8 570 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM370321": {
+    "title": "Товар",
+    "price": "4 100 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM364631": {
@@ -8969,11 +8939,6 @@
     "price": "1 460 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM352759": {
-    "title": "Товар",
-    "price": "675 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM360572": {
     "title": "Товар",
     "price": "579 000 ₽",
@@ -9054,14 +9019,9 @@
     "price": "317 000 ₽\n178 000 ₽\n -44%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM362237": {
-    "title": "Товар",
-    "price": "792 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM362011": {
     "title": "Товар",
-    "price": "363 000 ₽\n260 000 ₽\n -28%",
+    "price": "363 000 ₽\n250 000 ₽\n -31%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM361862": {
@@ -9184,14 +9144,14 @@
     "price": "220 000 ₽\n169 000 ₽\n -23%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM354984": {
-    "title": "Товар",
-    "price": "218 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM354986": {
     "title": "Товар",
     "price": "387 500 ₽\n310 000 ₽\n -20%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM354984": {
+    "title": "Товар",
+    "price": "218 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM354765": {
@@ -9319,12 +9279,12 @@
     "price": "284 500 ₽\n260 000 ₽\n -9%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM346148": {
+  "https://collect.tsum.ru/item/ITEM346150": {
     "title": "Товар",
     "price": "460 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM346150": {
+  "https://collect.tsum.ru/item/ITEM346148": {
     "title": "Товар",
     "price": "460 000 ₽",
     "in_stock": true
@@ -9439,14 +9399,14 @@
     "price": "196 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM333417": {
-    "title": "Товар",
-    "price": "164 500 ₽\n127 809 ₽\n -22%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM333405": {
     "title": "Товар",
     "price": "417 500 ₽\n351 000 ₽\n -16%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM333417": {
+    "title": "Товар",
+    "price": "164 500 ₽\n127 809 ₽\n -22%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM332796": {
@@ -10289,6 +10249,11 @@
     "price": "560 000 ₽\n197 950 ₽\n -65%",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM146698": {
+    "title": "Товар",
+    "price": "335 500 ₽\n157 500 ₽\n -53%",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM166184": {
     "title": "Товар",
     "price": "491 000 ₽\n239 200 ₽\n -51%",
@@ -10312,6 +10277,11 @@
   "https://collect.tsum.ru/item/ITEM231397": {
     "title": "Товар",
     "price": "265 500 ₽\n179 200 ₽\n -33%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM236714": {
+    "title": "Товар",
+    "price": "447 500 ₽\n113 350 ₽\n -75%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM256112": {
@@ -10434,14 +10404,14 @@
     "price": "2 990 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM399052": {
-    "title": "Товар",
-    "price": "920 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM399051": {
     "title": "Товар",
     "price": "350 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM399052": {
+    "title": "Товар",
+    "price": "920 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM69734": {
@@ -10497,6 +10467,11 @@
   "https://collect.tsum.ru/item/ITEM396101": {
     "title": "Товар",
     "price": "5 995 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM396064": {
+    "title": "Товар",
+    "price": "1 850 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM395979": {
@@ -10589,14 +10564,14 @@
     "price": "799 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM392966": {
-    "title": "Товар",
-    "price": "2 250 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM392965": {
     "title": "Товар",
     "price": "3 150 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM392966": {
+    "title": "Товар",
+    "price": "2 250 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM392891": {
@@ -11149,6 +11124,11 @@
     "price": "263 500 ₽\n176 000 ₽\n -33%",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM124433": {
+    "title": "Товар",
+    "price": "499 500 ₽\n189 000 ₽\n -62%",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM123258": {
     "title": "Товар",
     "price": "99 500 ₽\n70 000 ₽\n -30%",
@@ -11259,14 +11239,14 @@
     "price": "121 500 ₽\n35 750 ₽\n -71%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM48278": {
-    "title": "Товар",
-    "price": "121 500 ₽\n29 950 ₽\n -75%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM48242": {
     "title": "Товар",
     "price": "199 500 ₽\n56 150 ₽\n -72%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM48278": {
+    "title": "Товар",
+    "price": "121 500 ₽\n29 950 ₽\n -75%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM48203": {
@@ -11367,6 +11347,11 @@
   "https://collect.tsum.ru/item/ITEM361569": {
     "title": "Товар",
     "price": "352 000 ₽\n194 650 ₽\n -45%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM398693": {
+    "title": "Товар",
+    "price": "350 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM406047": {
@@ -11519,12 +11504,12 @@
     "price": "237 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM400610": {
+  "https://collect.tsum.ru/item/ITEM400609": {
     "title": "Товар",
     "price": "365 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM400581": {
+  "https://collect.tsum.ru/item/ITEM400610": {
     "title": "Товар",
     "price": "365 000 ₽",
     "in_stock": true
@@ -11544,6 +11529,11 @@
     "price": "365 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM400581": {
+    "title": "Товар",
+    "price": "365 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM400276": {
     "title": "Товар",
     "price": "310 000 ₽",
@@ -11557,11 +11547,6 @@
   "https://collect.tsum.ru/item/ITEM399217": {
     "title": "Товар",
     "price": "315 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM398693": {
-    "title": "Товар",
-    "price": "385 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM398148": {
@@ -12459,11 +12444,6 @@
     "price": "174 500 ₽\n70 000 ₽\n -60%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM62285": {
-    "title": "Товар",
-    "price": "85 500 ₽\n29 050 ₽\n -66%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM62274": {
     "title": "Товар",
     "price": "297 500 ₽\n79 950 ₽\n -73%",
@@ -12472,6 +12452,11 @@
   "https://collect.tsum.ru/item/ITEM62279": {
     "title": "Товар",
     "price": "338 500 ₽\n94 050 ₽\n -72%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM62285": {
+    "title": "Товар",
+    "price": "85 500 ₽\n29 050 ₽\n -66%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM48284": {
@@ -12532,11 +12517,6 @@
   "https://collect.tsum.ru/item/ITEM362488": {
     "title": "Товар",
     "price": "179 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM368665": {
-    "title": "Товар",
-    "price": "157 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM209434": {
@@ -12979,11 +12959,6 @@
     "price": "59 950 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM402348": {
-    "title": "Товар",
-    "price": "59 950 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM402350": {
     "title": "Товар",
     "price": "68 000 ₽",
@@ -13009,6 +12984,11 @@
     "price": "69 500 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM402348": {
+    "title": "Товар",
+    "price": "59 950 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM402331": {
     "title": "Товар",
     "price": "61 550 ₽",
@@ -13027,11 +13007,6 @@
   "https://collect.tsum.ru/item/ITEM402311": {
     "title": "Товар",
     "price": "84 900 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM402302": {
-    "title": "Товар",
-    "price": "85 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM402303": {
@@ -13062,6 +13037,11 @@
   "https://collect.tsum.ru/item/ITEM402301": {
     "title": "Товар",
     "price": "109 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM402302": {
+    "title": "Товар",
+    "price": "85 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM398677": {
@@ -13096,7 +13076,7 @@
   },
   "https://collect.tsum.ru/item/ITEM297284": {
     "title": "Товар",
-    "price": "53 150 ₽\n21 000 ₽\n -60%",
+    "price": "Цена неизвестна",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM401911": {
@@ -13154,11 +13134,6 @@
     "price": "109 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM401482": {
-    "title": "Товар",
-    "price": "61 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM401473": {
     "title": "Товар",
     "price": "59 950 ₽",
@@ -13172,6 +13147,11 @@
   "https://collect.tsum.ru/item/ITEM401481": {
     "title": "Товар",
     "price": "52 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM401482": {
+    "title": "Товар",
+    "price": "61 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM388259": {
@@ -13334,11 +13314,6 @@
     "price": "61 600 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM397697": {
-    "title": "Товар",
-    "price": "59 950 ₽\n45 000 ₽\n -25%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM397700": {
     "title": "Товар",
     "price": "59 000 ₽",
@@ -13352,6 +13327,11 @@
   "https://collect.tsum.ru/item/ITEM397693": {
     "title": "Товар",
     "price": "59 950 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM397697": {
+    "title": "Товар",
+    "price": "59 950 ₽\n45 000 ₽\n -25%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM397574": {
@@ -13394,14 +13374,14 @@
     "price": "69 300 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM396710": {
-    "title": "Товар",
-    "price": "59 950 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM396712": {
     "title": "Товар",
     "price": "55 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM396710": {
+    "title": "Товар",
+    "price": "59 950 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM396656": {
@@ -13747,11 +13727,6 @@
   "https://collect.tsum.ru/item/ITEM373559": {
     "title": "Товар",
     "price": "124 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM386203": {
-    "title": "Товар",
-    "price": "69 200 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM299947": {
@@ -14164,12 +14139,12 @@
     "price": "150 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM402580": {
+  "https://collect.tsum.ru/item/ITEM402568": {
     "title": "Товар",
     "price": "171 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM402568": {
+  "https://collect.tsum.ru/item/ITEM402580": {
     "title": "Товар",
     "price": "171 000 ₽",
     "in_stock": true
@@ -14359,17 +14334,17 @@
     "price": "153 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM399777": {
-    "title": "Товар",
-    "price": "86 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM399775": {
     "title": "Товар",
     "price": "86 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM399776": {
+    "title": "Товар",
+    "price": "86 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM399777": {
     "title": "Товар",
     "price": "86 500 ₽",
     "in_stock": true
@@ -14529,14 +14504,14 @@
     "price": "171 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM394441": {
-    "title": "Товар",
-    "price": "146 200 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM394469": {
     "title": "Товар",
     "price": "107 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM394441": {
+    "title": "Товар",
+    "price": "146 200 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM394279": {
@@ -14694,11 +14669,6 @@
     "price": "45 900 ₽\n8 850 ₽\n -81%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM273147": {
-    "title": "Товар",
-    "price": "34 550 ₽\n7 400 ₽\n -79%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM304598": {
     "title": "Товар",
     "price": "87 350 ₽\n38 300 ₽\n -56%",
@@ -14789,11 +14759,6 @@
     "price": "75 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM299926": {
-    "title": "Товар",
-    "price": "49 950 ₽\n33 200 ₽\n -34%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM386788": {
     "title": "Товар",
     "price": "116 500 ₽",
@@ -14851,7 +14816,7 @@
   },
   "https://collect.tsum.ru/item/ITEM334082": {
     "title": "Товар",
-    "price": "68 300 ₽\n30 250 ₽\n -56%",
+    "price": "Цена неизвестна",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM339488": {
@@ -14909,11 +14874,6 @@
     "price": "190 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM405937": {
-    "title": "Товар",
-    "price": "115 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM405939": {
     "title": "Товар",
     "price": "89 900 ₽",
@@ -14927,11 +14887,6 @@
   "https://collect.tsum.ru/item/ITEM405864": {
     "title": "Товар",
     "price": "99 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM405800": {
-    "title": "Товар",
-    "price": "129 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM405811": {
@@ -14949,14 +14904,29 @@
     "price": "77 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM405796": {
+    "title": "Товар",
+    "price": "120 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM405800": {
+    "title": "Товар",
+    "price": "129 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM299926": {
+    "title": "Товар",
+    "price": "49 950 ₽\n33 200 ₽\n -34%",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM367247": {
     "title": "Товар",
     "price": "53 700 ₽\n25 900 ₽\n -52%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM405796": {
+  "https://collect.tsum.ru/item/ITEM405779": {
     "title": "Товар",
-    "price": "120 000 ₽",
+    "price": "89 950 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM405772": {
@@ -14972,11 +14942,6 @@
   "https://collect.tsum.ru/item/ITEM405778": {
     "title": "Товар",
     "price": "88 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM405779": {
-    "title": "Товар",
-    "price": "89 950 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM391907": {
@@ -15039,11 +15004,6 @@
     "price": "99 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM405370": {
-    "title": "Товар",
-    "price": "49 950 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM405294": {
     "title": "Товар",
     "price": "261 500 ₽",
@@ -15099,11 +15059,6 @@
     "price": "69 950 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM404543": {
-    "title": "Товар",
-    "price": "135 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM404555": {
     "title": "Товар",
     "price": "199 500 ₽",
@@ -15114,14 +15069,19 @@
     "price": "199 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM404504": {
+  "https://collect.tsum.ru/item/ITEM404543": {
     "title": "Товар",
-    "price": "59 950 ₽",
+    "price": "135 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM404494": {
     "title": "Товар",
     "price": "116 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM404504": {
+    "title": "Товар",
+    "price": "59 950 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM383984": {
@@ -15164,6 +15124,11 @@
     "price": "148 500 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM403864": {
+    "title": "Товар",
+    "price": "79 950 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM403842": {
     "title": "Товар",
     "price": "95 350 ₽",
@@ -15172,11 +15137,6 @@
   "https://collect.tsum.ru/item/ITEM403843": {
     "title": "Товар",
     "price": "85 800 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM403864": {
-    "title": "Товар",
-    "price": "79 950 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM383706": {
@@ -15229,11 +15189,6 @@
     "price": "63 950 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM402901": {
-    "title": "Товар",
-    "price": "115 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM389484": {
     "title": "Товар",
     "price": "108 000 ₽",
@@ -15272,11 +15227,6 @@
   "https://collect.tsum.ru/item/ITEM388498": {
     "title": "Товар",
     "price": "89 550 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM402221": {
-    "title": "Товар",
-    "price": "29 700 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM402222": {
@@ -15364,6 +15314,11 @@
     "price": "58 350 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM308938": {
+    "title": "Товар",
+    "price": "79 950 ₽\n63 800 ₽\n -20%",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM312368": {
     "title": "Товар",
     "price": "27 850 ₽\n25 350 ₽\n -9%",
@@ -15419,11 +15374,6 @@
     "price": "47 100 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM400396": {
-    "title": "Товар",
-    "price": "125 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM400405": {
     "title": "Товар",
     "price": "120 000 ₽",
@@ -15432,6 +15382,11 @@
   "https://collect.tsum.ru/item/ITEM400392": {
     "title": "Товар",
     "price": "69 950 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM400396": {
+    "title": "Товар",
+    "price": "125 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM386626": {
@@ -15499,14 +15454,14 @@
     "price": "51 600 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM397877": {
-    "title": "Товар",
-    "price": "89 750 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM397864": {
     "title": "Товар",
     "price": "59 950 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM397877": {
+    "title": "Товар",
+    "price": "89 750 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM397862": {
@@ -15944,6 +15899,11 @@
     "price": "72 250 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM378521": {
+    "title": "Товар",
+    "price": "108 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM402896": {
     "title": "Товар",
     "price": "69 000 ₽",
@@ -16064,11 +16024,6 @@
     "price": "49 950 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM405804": {
-    "title": "Товар",
-    "price": "169 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM405807": {
     "title": "Товар",
     "price": "69 250 ₽",
@@ -16077,6 +16032,11 @@
   "https://collect.tsum.ru/item/ITEM405812": {
     "title": "Товар",
     "price": "115 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM405804": {
+    "title": "Товар",
+    "price": "169 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM405781": {
@@ -16234,14 +16194,14 @@
     "price": "165 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM404525": {
-    "title": "Товар",
-    "price": "42 450 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM404506": {
     "title": "Товар",
     "price": "75 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM404525": {
+    "title": "Товар",
+    "price": "42 450 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM404492": {
@@ -16274,11 +16234,6 @@
     "price": "103 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM351743": {
-    "title": "Товар",
-    "price": "49 500 ₽\n34 500 ₽\n -30%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM401194": {
     "title": "Товар",
     "price": "42 900 ₽",
@@ -16304,11 +16259,6 @@
     "price": "140 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM403851": {
-    "title": "Товар",
-    "price": "89 950 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM403859": {
     "title": "Товар",
     "price": "159 000 ₽",
@@ -16322,6 +16272,11 @@
   "https://collect.tsum.ru/item/ITEM403838": {
     "title": "Товар",
     "price": "85 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM403851": {
+    "title": "Товар",
+    "price": "89 950 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM390208": {
@@ -16429,22 +16384,17 @@
     "price": "84 600 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM402960": {
-    "title": "Товар",
-    "price": "105 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM402951": {
     "title": "Товар",
     "price": "105 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM402894": {
+  "https://collect.tsum.ru/item/ITEM402960": {
     "title": "Товар",
     "price": "105 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM402895": {
+  "https://collect.tsum.ru/item/ITEM402894": {
     "title": "Товар",
     "price": "105 000 ₽",
     "in_stock": true
@@ -16524,14 +16474,14 @@
     "price": "77 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM402145": {
-    "title": "Товар",
-    "price": "85 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM402149": {
     "title": "Товар",
     "price": "103 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM402145": {
+    "title": "Товар",
+    "price": "85 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM402126": {
@@ -16564,14 +16514,14 @@
     "price": "99 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM401624": {
+  "https://collect.tsum.ru/item/ITEM401644": {
     "title": "Товар",
     "price": "99 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM401578": {
+  "https://collect.tsum.ru/item/ITEM401624": {
     "title": "Товар",
-    "price": "120 000 ₽",
+    "price": "99 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM401587": {
@@ -16582,6 +16532,11 @@
   "https://collect.tsum.ru/item/ITEM401589": {
     "title": "Товар",
     "price": "79 950 ₽\n69 950 ₽\n -13%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM401578": {
+    "title": "Товар",
+    "price": "120 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM381467": {
@@ -16649,6 +16604,11 @@
     "price": "48 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM401310": {
+    "title": "Товар",
+    "price": "49 950 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM401307": {
     "title": "Товар",
     "price": "77 000 ₽",
@@ -16657,11 +16617,6 @@
   "https://collect.tsum.ru/item/ITEM401309": {
     "title": "Товар",
     "price": "49 900 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM401310": {
-    "title": "Товар",
-    "price": "49 950 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM388092": {
@@ -16722,11 +16677,6 @@
   "https://collect.tsum.ru/item/ITEM387698": {
     "title": "Товар",
     "price": "69 950 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM387705": {
-    "title": "Товар",
-    "price": "87 300 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM400968": {
@@ -16814,6 +16764,11 @@
     "price": "130 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM399417": {
+    "title": "Товар",
+    "price": "97 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM399418": {
     "title": "Товар",
     "price": "97 000 ₽",
@@ -16827,11 +16782,6 @@
   "https://collect.tsum.ru/item/ITEM399398": {
     "title": "Товар",
     "price": "99 300 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM399417": {
-    "title": "Товар",
-    "price": "97 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM399262": {
@@ -16901,17 +16851,17 @@
   },
   "https://collect.tsum.ru/item/ITEM398437": {
     "title": "Товар",
-    "price": "113 000 ₽",
+    "price": "110 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM398438": {
     "title": "Товар",
-    "price": "113 000 ₽",
+    "price": "109 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM398439": {
     "title": "Товар",
-    "price": "113 000 ₽",
+    "price": "108 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM398390": {
@@ -16929,14 +16879,14 @@
     "price": "49 950 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM397813": {
-    "title": "Товар",
-    "price": "91 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM397817": {
     "title": "Товар",
     "price": "71 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM397813": {
+    "title": "Товар",
+    "price": "91 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM397593": {
@@ -17126,7 +17076,7 @@
   },
   "https://collect.tsum.ru/item/ITEM385737": {
     "title": "Товар",
-    "price": "81 950 ₽",
+    "price": "78 950 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM335987": {
@@ -17557,11 +17507,6 @@
   "https://collect.tsum.ru/item/ITEM403285": {
     "title": "Товар",
     "price": "269 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM356814": {
-    "title": "Товар",
-    "price": "59 950 ₽\n35 000 ₽\n -42%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM373278": {
@@ -18089,14 +18034,14 @@
     "price": "318 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM397932": {
-    "title": "Товар",
-    "price": "230 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM397936": {
     "title": "Товар",
     "price": "145 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM397932": {
+    "title": "Товар",
+    "price": "230 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM397881": {
@@ -18139,22 +18084,12 @@
     "price": "99 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM396416": {
-    "title": "Товар",
-    "price": "220 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM395590": {
     "title": "Товар",
     "price": "189 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM395219": {
-    "title": "Товар",
-    "price": "99 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM395196": {
     "title": "Товар",
     "price": "99 500 ₽",
     "in_stock": true
@@ -18354,6 +18289,11 @@
     "price": "172 500 ₽\n76 000 ₽\n -56%",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM406005": {
+    "title": "Товар",
+    "price": "360 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM406088": {
     "title": "Товар",
     "price": "450 000 ₽",
@@ -18367,11 +18307,6 @@
   "https://collect.tsum.ru/item/ITEM406076": {
     "title": "Товар",
     "price": "375 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM406005": {
-    "title": "Товар",
-    "price": "379 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM405751": {
@@ -18429,6 +18364,11 @@
     "price": "450 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM404299": {
+    "title": "Товар",
+    "price": "186 000 ₽\n161 000 ₽\n -13%",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM404289": {
     "title": "Товар",
     "price": "121 000 ₽",
@@ -18437,11 +18377,6 @@
   "https://collect.tsum.ru/item/ITEM404297": {
     "title": "Товар",
     "price": "93 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM404299": {
-    "title": "Товар",
-    "price": "186 000 ₽\n161 000 ₽\n -13%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM369440": {
@@ -18517,6 +18452,11 @@
   "https://collect.tsum.ru/item/ITEM395405": {
     "title": "Товар",
     "price": "159 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM401751": {
+    "title": "Товар",
+    "price": "158 500 ₽\n79 950 ₽\n -50%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM401615": {
@@ -18904,11 +18844,6 @@
     "price": "192 500 ₽\n115 000 ₽\n -40%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM281875": {
-    "title": "Товар",
-    "price": "141 000 ₽\n63 600 ₽\n -55%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM310629": {
     "title": "Товар",
     "price": "199 500 ₽\n112 800 ₽\n -43%",
@@ -18919,14 +18854,14 @@
     "price": "107 500 ₽\n84 000 ₽\n -22%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM321790": {
-    "title": "Товар",
-    "price": "328 000 ₽\n237 850 ₽\n -27%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM370516": {
     "title": "Товар",
     "price": "330 000 ₽\n204 650 ₽\n -38%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM321790": {
+    "title": "Товар",
+    "price": "328 000 ₽\n237 850 ₽\n -27%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM406085": {
@@ -19029,6 +18964,11 @@
     "price": "2 300 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM281875": {
+    "title": "Товар",
+    "price": "141 000 ₽\n63 600 ₽\n -55%",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM404232": {
     "title": "Товар",
     "price": "124 000 ₽",
@@ -19126,7 +19066,7 @@
   },
   "https://collect.tsum.ru/item/ITEM397403": {
     "title": "Товар",
-    "price": "235 500 ₽",
+    "price": "230 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM402943": {
@@ -19854,19 +19794,19 @@
     "price": "385 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM403538": {
-    "title": "Товар",
-    "price": "175 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM403536": {
     "title": "Товар",
     "price": "198 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM403538": {
+    "title": "Товар",
+    "price": "175 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM403388": {
     "title": "Товар",
-    "price": "399 500 ₽",
+    "price": "389 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM403332": {
@@ -19877,6 +19817,11 @@
   "https://collect.tsum.ru/item/ITEM402676": {
     "title": "Товар",
     "price": "389 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM398913": {
+    "title": "Товар",
+    "price": "2 195 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM401011": {
@@ -19929,11 +19874,6 @@
     "price": "95 200 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM380955": {
-    "title": "Товар",
-    "price": "106 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM380662": {
     "title": "Товар",
     "price": "95 200 ₽",
@@ -19972,11 +19912,6 @@
   "https://collect.tsum.ru/item/ITEM378310": {
     "title": "Товар",
     "price": "99 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM376973": {
-    "title": "Товар",
-    "price": "65 900 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM376086": {
@@ -20079,11 +20014,6 @@
     "price": "72 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM317127": {
-    "title": "Товар",
-    "price": "56 950 ₽\n46 550 ₽\n -18%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM123646": {
     "title": "Товар",
     "price": "31 100 ₽\n15 000 ₽\n -52%",
@@ -20097,11 +20027,6 @@
   "https://collect.tsum.ru/item/ITEM397323": {
     "title": "Товар",
     "price": "170 500 ₽\n135 000 ₽\n -21%",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM405840": {
-    "title": "Товар",
-    "price": "79 950 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM319715": {
@@ -20124,11 +20049,6 @@
     "price": "49 950 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM405794": {
-    "title": "Товар",
-    "price": "89 950 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM405661": {
     "title": "Товар",
     "price": "140 000 ₽",
@@ -20147,11 +20067,6 @@
   "https://collect.tsum.ru/item/ITEM405421": {
     "title": "Товар",
     "price": "160 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM405422": {
-    "title": "Товар",
-    "price": "170 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM405287": {
@@ -20209,11 +20124,6 @@
     "price": "130 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM403739": {
-    "title": "Товар",
-    "price": "69 900 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM403740": {
     "title": "Товар",
     "price": "69 900 ₽",
@@ -20227,11 +20137,6 @@
   "https://collect.tsum.ru/item/ITEM383400": {
     "title": "Товар",
     "price": "119 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM403094": {
-    "title": "Товар",
-    "price": "99 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM402885": {
@@ -20272,11 +20177,6 @@
   "https://collect.tsum.ru/item/ITEM402068": {
     "title": "Товар",
     "price": "108 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM402034": {
-    "title": "Товар",
-    "price": "82 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM402036": {
@@ -20322,11 +20222,6 @@
   "https://collect.tsum.ru/item/ITEM400606": {
     "title": "Товар",
     "price": "88 450 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM400298": {
-    "title": "Товар",
-    "price": "98 450 ₽\n59 950 ₽\n -39%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM400023": {
@@ -20375,6 +20270,11 @@
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM398105": {
+    "title": "Товар",
+    "price": "89 950 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM398113": {
     "title": "Товар",
     "price": "89 950 ₽",
     "in_stock": true
@@ -20429,11 +20329,6 @@
     "price": "89 950 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM396846": {
-    "title": "Товар",
-    "price": "89 950 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM396732": {
     "title": "Товар",
     "price": "158 000 ₽",
@@ -20484,11 +20379,6 @@
     "price": "89 950 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM374793": {
-    "title": "Товар",
-    "price": "103 500 ₽\n40 150 ₽\n -61%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM334613": {
     "title": "Товар",
     "price": "95 800 ₽",
@@ -20524,6 +20414,11 @@
     "price": "99 500 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM405797": {
+    "title": "Товар",
+    "price": "125 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM405765": {
     "title": "Товар",
     "price": "150 000 ₽",
@@ -20542,11 +20437,6 @@
   "https://collect.tsum.ru/item/ITEM404783": {
     "title": "Товар",
     "price": "65 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM404745": {
-    "title": "Товар",
-    "price": "125 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM404059": {
@@ -20639,6 +20529,11 @@
     "price": "52 250 ₽\n45 000 ₽\n -14%",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM404745": {
+    "title": "Товар",
+    "price": "125 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM342156": {
     "title": "Товар",
     "price": "74 700 ₽\n49 000 ₽\n -34%",
@@ -20657,11 +20552,6 @@
   "https://collect.tsum.ru/item/ITEM385858": {
     "title": "Товар",
     "price": "62 350 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM345568": {
-    "title": "Товар",
-    "price": "65 800 ₽\n45 250 ₽\n -31%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM385330": {
@@ -20774,6 +20664,11 @@
     "price": "56 950 ₽\n51 350 ₽\n -10%",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM392031": {
+    "title": "Товар",
+    "price": "88 200 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM392032": {
     "title": "Товар",
     "price": "89 100 ₽",
@@ -20804,14 +20699,14 @@
     "price": "56 950 ₽\n27 750 ₽\n -51%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM403925": {
-    "title": "Товар",
-    "price": "99 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM376315": {
     "title": "Товар",
     "price": "51 700 ₽\n42 850 ₽\n -17%",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM345568": {
+    "title": "Товар",
+    "price": "65 800 ₽\n45 250 ₽\n -31%",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM214211": {
@@ -20874,12 +20769,17 @@
     "price": "75 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM399463": {
+  "https://collect.tsum.ru/item/ITEM399461": {
     "title": "Товар",
-    "price": "95 000 ₽",
+    "price": "75 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM399464": {
+  "https://collect.tsum.ru/item/ITEM399462": {
+    "title": "Товар",
+    "price": "75 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM399463": {
     "title": "Товар",
     "price": "95 000 ₽",
     "in_stock": true
@@ -20892,16 +20792,6 @@
   "https://collect.tsum.ru/item/ITEM399466": {
     "title": "Товар",
     "price": "82 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM399461": {
-    "title": "Товар",
-    "price": "75 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM399462": {
-    "title": "Товар",
-    "price": "75 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM319977": {
@@ -21159,6 +21049,11 @@
     "price": "71 950 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM404490": {
+    "title": "Товар",
+    "price": "99 500 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM404491": {
     "title": "Товар",
     "price": "103 000 ₽",
@@ -21207,11 +21102,6 @@
   "https://collect.tsum.ru/item/ITEM402909": {
     "title": "Товар",
     "price": "89 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM402902": {
-    "title": "Товар",
-    "price": "178 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM402727": {
@@ -21284,14 +21174,14 @@
     "price": "79 950 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM400315": {
-    "title": "Товар",
-    "price": "99 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM400319": {
     "title": "Товар",
     "price": "99 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM400315": {
+    "title": "Товар",
+    "price": "99 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM399815": {
@@ -21304,14 +21194,14 @@
     "price": "103 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM399399": {
-    "title": "Товар",
-    "price": "99 400 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM399412": {
     "title": "Товар",
     "price": "97 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM399399": {
+    "title": "Товар",
+    "price": "99 400 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM399143": {
@@ -21469,11 +21359,6 @@
     "price": "234 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM405662": {
-    "title": "Товар",
-    "price": "360 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM405663": {
     "title": "Товар",
     "price": "360 000 ₽",
@@ -21512,6 +21397,11 @@
   "https://collect.tsum.ru/item/ITEM405655": {
     "title": "Товар",
     "price": "350 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM405662": {
+    "title": "Товар",
+    "price": "360 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM391689": {
@@ -21584,14 +21474,14 @@
     "price": "234 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM402605": {
-    "title": "Товар",
-    "price": "315 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM402602": {
     "title": "Товар",
     "price": "340 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM402605": {
+    "title": "Товар",
+    "price": "315 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM402013": {
@@ -21639,6 +21529,11 @@
     "price": "325 000 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM399280": {
+    "title": "Товар",
+    "price": "399 500 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM399271": {
     "title": "Товар",
     "price": "270 000 ₽",
@@ -21647,11 +21542,6 @@
   "https://collect.tsum.ru/item/ITEM399272": {
     "title": "Товар",
     "price": "350 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM399280": {
-    "title": "Товар",
-    "price": "399 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM396574": {
@@ -21704,17 +21594,17 @@
     "price": "175 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM366962": {
-    "title": "Товар",
-    "price": "415 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM366955": {
     "title": "Товар",
     "price": "415 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM366961": {
+    "title": "Товар",
+    "price": "415 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM366962": {
     "title": "Товар",
     "price": "415 500 ₽",
     "in_stock": true
@@ -21789,6 +21679,11 @@
     "price": "212 500 ₽",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM351841": {
+    "title": "Товар",
+    "price": "68 200 ₽\n52 900 ₽\n -22%",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM365925": {
     "title": "Товар",
     "price": "64 250 ₽",
@@ -21797,6 +21692,16 @@
   "https://collect.tsum.ru/item/ITEM406084": {
     "title": "Товар",
     "price": "180 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM379067": {
+    "title": "Товар",
+    "price": "74 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM405549": {
+    "title": "Товар",
+    "price": "49 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM405503": {
@@ -21839,21 +21744,6 @@
     "price": "180 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM379298": {
-    "title": "Товар",
-    "price": "87 600 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM379067": {
-    "title": "Товар",
-    "price": "74 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM404713": {
-    "title": "Товар",
-    "price": "29 700 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM397809": {
     "title": "Товар",
     "price": "349 000 ₽",
@@ -21869,16 +21759,6 @@
     "price": "135 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM402907": {
-    "title": "Товар",
-    "price": "67 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM402908": {
-    "title": "Товар",
-    "price": "119 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM402921": {
     "title": "Товар",
     "price": "110 000 ₽",
@@ -21887,6 +21767,16 @@
   "https://collect.tsum.ru/item/ITEM402922": {
     "title": "Товар",
     "price": "110 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM402907": {
+    "title": "Товар",
+    "price": "67 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM402908": {
+    "title": "Товар",
+    "price": "119 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM389476": {
@@ -22204,11 +22094,6 @@
     "price": "82 000 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM365293": {
-    "title": "Товар",
-    "price": "120 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM357116": {
     "title": "Товар",
     "price": "78 000 ₽",
@@ -22419,11 +22304,6 @@
     "price": "46 200 ₽\n41 350 ₽\n -10%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM319834": {
-    "title": "Товар",
-    "price": "62 050 ₽\n39 700 ₽\n -36%",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM330712": {
     "title": "Товар",
     "price": "48 050 ₽\n42 550 ₽\n -11%",
@@ -22544,16 +22424,6 @@
     "price": "49 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM405416": {
-    "title": "Товар",
-    "price": "105 500 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM405417": {
-    "title": "Товар",
-    "price": "110 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM405418": {
     "title": "Товар",
     "price": "85 000 ₽",
@@ -22564,14 +22434,19 @@
     "price": "64 750 ₽\n59 950 ₽\n -7%",
     "in_stock": true
   },
+  "https://collect.tsum.ru/item/ITEM405416": {
+    "title": "Товар",
+    "price": "105 500 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM405417": {
+    "title": "Товар",
+    "price": "110 000 ₽",
+    "in_stock": true
+  },
   "https://collect.tsum.ru/item/ITEM405293": {
     "title": "Товар",
     "price": "59 950 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM405267": {
-    "title": "Товар",
-    "price": "120 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM404599": {
@@ -22659,11 +22534,6 @@
     "price": "116 500 ₽\n79 950 ₽\n -31%",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM376788": {
-    "title": "Товар",
-    "price": "63 950 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM365603": {
     "title": "Товар",
     "price": "26 400 ₽\n23 000 ₽\n -13%",
@@ -22744,16 +22614,6 @@
     "price": "75 500 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM403244": {
-    "title": "Товар",
-    "price": "65 000 ₽",
-    "in_stock": true
-  },
-  "https://collect.tsum.ru/item/ITEM403245": {
-    "title": "Товар",
-    "price": "82 950 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM403220": {
     "title": "Товар",
     "price": "75 000 ₽",
@@ -22775,6 +22635,16 @@
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM403232": {
+    "title": "Товар",
+    "price": "82 950 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM403244": {
+    "title": "Товар",
+    "price": "65 000 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM403245": {
     "title": "Товар",
     "price": "82 950 ₽",
     "in_stock": true
@@ -23109,11 +22979,6 @@
     "price": "79 950 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM399878": {
-    "title": "Товар",
-    "price": "99 500 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM399852": {
     "title": "Товар",
     "price": "72 500 ₽",
@@ -23137,6 +23002,11 @@
   "https://collect.tsum.ru/item/ITEM399876": {
     "title": "Товар",
     "price": "82 950 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM399878": {
+    "title": "Товар",
+    "price": "99 500 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM399799": {
@@ -23211,7 +23081,7 @@
   },
   "https://collect.tsum.ru/item/ITEM379763": {
     "title": "Товар",
-    "price": "62 800 ₽",
+    "price": "59 100 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM379764": {
@@ -23394,11 +23264,6 @@
     "price": "72 900 ₽",
     "in_stock": true
   },
-  "https://collect.tsum.ru/item/ITEM371089": {
-    "title": "Товар",
-    "price": "79 000 ₽",
-    "in_stock": true
-  },
   "https://collect.tsum.ru/item/ITEM371074": {
     "title": "Товар",
     "price": "63 000 ₽",
@@ -23407,6 +23272,11 @@
   "https://collect.tsum.ru/item/ITEM371078": {
     "title": "Товар",
     "price": "64 900 ₽",
+    "in_stock": true
+  },
+  "https://collect.tsum.ru/item/ITEM371089": {
+    "title": "Товар",
+    "price": "79 000 ₽",
     "in_stock": true
   },
   "https://collect.tsum.ru/item/ITEM371090": {
